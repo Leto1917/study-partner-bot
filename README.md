@@ -45,6 +45,7 @@ README.md   описание проекта
 - GitHub-репозиторий: https://github.com/Leto1917/study-partner-bot
 - YouGile: https://ru.yougile.com/team/d0ef0d6399e3/College-project
 - Презентация ПЗ3: `docs/ПЗ3_Презентация_результаты_опроса_ИТОГ.pptx`
+- Презентация для защиты: `docs/Презентация_питч_проекта.pptx`
 - Паспорт проекта: `docs/Паспорт_проекта_ИТОГ.docx`
 - Отчёт по проекту: `docs/Отчет_по_проекту_ИТОГ.docx`
 

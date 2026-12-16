@@ -1,11 +1,15 @@
 # ПЗ. Git: аккаунт и репозиторий
 
+> **Статус на 16.12.2026:** аккаунт `Leto1917` создан, репозиторий
+> https://github.com/Leto1917/study-partner-bot опубликован (public, ветка `main`,
+> 7 коммитов). Инструкция ниже — как это сделано, для истории и повторения.
+
 ## 1. Создать аккаунт GitHub (5 минут, только вручную)
 
 Аккаунт нельзя создать автоматически: GitHub требует подтверждённый email и проверку «не робот».
 
 1. Открой https://github.com/signup
-2. Укажи email, пароль и username (например, `larisa-stepanova`).
+2. Укажи email, пароль и username (в проекте — `Leto1917`).
 3. Подтверди письмо из GitHub.
 4. Включи двухфакторную аутентификацию: **Settings → Password and authentication → Two-factor authentication**.
 5. Заполни профиль: имя, фото, город.
@@ -22,11 +26,11 @@
 
 ## 3. Загрузить готовый локальный репозиторий
 
-В папке `repo` уже есть git-история (2 коммита). Открой PowerShell:
+В папке `repo` уже есть git-история (7 коммитов). Открой PowerShell:
 
 ```powershell
 cd "путь\к\repo"
-git remote add origin https://github.com/<username>/study-partner-bot.git
+git remote add origin https://github.com/Leto1917/study-partner-bot.git
 git branch -M main
 git push -u origin main
 ```
@@ -44,17 +48,18 @@ git push -u origin main
 Отправь в Google Класс ссылку на репозиторий:
 
 ```
-https://github.com/<username>/study-partner-bot
+https://github.com/Leto1917/study-partner-bot
 ```
 
 Готовый текст:
 
-> Здравствуйте! Репозиторий проекта «Бот для поиска партнёров по учёбе в Telegram»: https://github.com/<username>/study-partner-bot. Команда: Степанова Лариса, Копылов Степан, группа 9РВП-1.25. В репозитории — паспорт проекта, презентация, данные опроса и README.
+> Здравствуйте! Репозиторий проекта «Бот для поиска партнёров по учёбе в Telegram»: https://github.com/Leto1917/study-partner-bot. Команда: Степанова Лариса, Копылов Степан, группа 9РВП-1.25П. В репозитории — паспорт проекта, отчёт, презентация, данные опроса и README.
 
 ## 6. Что уже лежит в репозитории
 
 - `README.md` — описание проекта, проблема, KPI, структура;
-- `docs/Паспорт_проекта_ПЗ5.docx` — паспорт с проблемой, KPI, задачами, календарным планом и ресурсами;
+- `docs/Паспорт_проекта_ИТОГ.docx` — итоговый паспорт проекта;
+- `docs/Отчет_по_проекту_ИТОГ.docx` — финальный отчёт с содержанием;
 - `docs/ПЗ3_Презентация_результаты_опроса_ИТОГ.pptx` — презентация ПЗ3;
 - `docs/YouGile_ссылка.md` — ссылка на доску задач;
 - `data/svodka_rezultatov_oprosa.csv` — сводка опроса ЦА.
